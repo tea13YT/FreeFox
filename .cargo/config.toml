@@ -1,0 +1,6 @@
+# Elsődleges cél: Windows. Linuxon a `cargo run` / `cargo test` wine alatt fut.
+[build]
+target = "x86_64-pc-windows-gnu"
+
+[target.x86_64-pc-windows-gnu]
+runner = "wine"

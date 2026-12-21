@@ -1,0 +1,275 @@
+Felhasználási feltételek és adatvédelmi tájékoztató
+
+1.)
+A 2HB FoxComm Rendszer, mint önállóan működő független alrendszer fejlesztője, és szerzője a 2HB Informatika
+fejlesztő csapat, mely minden jogot fenntart a terjesztéssel kapcsolatban!
+1.a.)
+A 2HB FoxComm  integrált rendszer, bejegyzett szellemi tulajdon, melyet a COMODO/Sectigo
+Certification Authority digitálisan aláírt, és Magyarországon, közjegyző hitelesített!
+Ezáltal a 2HB FoxComm Alrendszer bejegyzett szellemi tulajdon, és minden országban
+oltalom alatt álló fejlesztésnek számít! A 2HB Informatika Minden jogot fenntart a
+szoftver összetevőire, kivétel az integrált harmadik féltől származó szoftverekre, melykre
+vonatkozóan az azt fejlesztő szoftverkészítők jogai az irányadók!
+1.b.)
+A 2HB FoxComm kizárólag gazdagépen telepíthető! Minden nemű virtuális rendszerre
+történő telepítését a fejlesztők tiltják! Ebből a célból a szoftvert virtuális platform
+elleni védelemmel láttuk el, mely megakadályozza a nem közvetlen platformokon
+(Sandbox, Virtualbox, VMware, stb. ) történő elindítást. A védelem kijátszása, vagy
+annak kísérlete az ÁSZF megsértésének számít, mely a program használatából történő
+kizárás mellett, büntető eljárást von maga után MINDEN esetben!
+1.c)
+A 2HB FoxComm rendszer forráskódjának ill. védelmének visszafejtése és/vagy annak
+kísérlete, illetve a Fox rendszer nem rendeltetés-szerű használatának bármely közösségi
+platformon történő bemutatása, (Pl Facebook, Youtube, bűnöző oldalak stb.) kifejezetten tiltott,
+és minden esetben büntető eljárást von maga után!
+2.)
+A 2HB FoxComm Rendszer használatbavételével az ÁSZF-et elfogadottnak tekintik a fejlesztők.
+2a.)
+Nyilas János, (DGG mester/Solution master) Többszörös ráglamai, félre vezető tartalmai, és több éve tartó zaklatásai
+miatt, számára bármely 2HB szoftver (Bele értve a FoxComm rendszert is) használata a legszigorúbban tiltott!
+3.)
+A 2HB FoxComm Rendszer nem ingyenesen kerül forgalomba. A termék vételára kizárólagosan a 2HB FoxComm Rendszerre, és minden, a 2HB Informatika által integrált kiegészítő eszköz fejlesztési költségeire terjed ki. Ez a vételár a Windows operációs rendszert NEM TARTALMAZZA! Természetesen a Microsoft Windows operációs rendszert aktiválni és licencelni kell, mely a felhasználó feladata!
+4.)
+A 2HB FoxComm Rendszer az eredeti Windows operációs rendszeren nem hajt végre meg nem engedett módosításokat. Minden, a 2HB FoxComm Rendszer által beállított érték legálisan, és jogtisztán konfigurálható a Windows operációs rendszerben, a megváltoztatott értékek visszaállíthatóak az eredeti paraméterekre.
+5.)
+Telepítésekor a gyári állapotú Windows operációs rendszer kerül installálásra, mely a Fox Community Keretrendszer segítségével tetszőlegesen konfigurálható.
+6.)
+A 2HB FoxComm Rendszer nem tartalmaz semmilyen, a Windows operációs rendszer aktiválásához szükséges megoldást, a licencelése, illetve az aktiválása a felhasználó által történik.
+7.)
+Az egyéni fejlesztésű 2HB FoxComm Rendszer frissítéseinek és javításainak kiadására a fejlesztő fenntartja a jogot, ideértve az egyes modulok hozzáadását vagy eltávolítását.
+8.)
+A 2HB FoxComm Rendszer forrásának felhasználó általi terjesztését a fejlesztők nem engedélyezik, a fizetett változat tovább terjesztéséhez, és tovább értékesítéséhez a fejlesztő nem járul hozzá!
+8b.)
+ A FOX rendszer titkosított forráskódú. Minden nemű forráskód visszafejtés vagy a visszafejtéssel történő
+próbálkozás bűncselekménynek minősül, (kódtörés) amely, a fejlesztők tudomására jutását követően, haladéktalanul peres
+eljárás indítványozásának megkezdését vonja magával az illetékes hatóságok bevonásával!
+8c.)
+A FOX rendszer nem futtatható virtuális környezetben ( sandbox, virtualbox, vmware, esxi, stb..) A fejlesztők kifejezetten megtiltják a virtuális platformon történő használatot! A virtuális platformú indítás FOX-Rendszer szinten blokkolt. (A gazdarendszerre: Windows ez nem vonatkozik!) Ezen védelem kijátszása vagy annak kísérlete bűncselekménynek minősül, (visszaélés) amely, a fejlesztők tudomására jutását követően, haladéktalanul pereseljárás indítványozásának megkezdését vonja magával az illetékes hatóságok bevonásával!
+8.d)
+A Fox rendszer működésének, részeinek vagy egészének bemutatása, a közösségi és egyéb online/offline platformon kizárólag a fejlesztők jogköre! Vásárló/felhasználó/bármely természetes személy számára kifelyezetten tilos a FOX rendszerről tartalmat
+gyártani, és azt ártó/bántó/lejárató jelleggel közzétenni.
+Tartalmak közzétételére, kizárólag kulturált keretek között, KIZÁRÓLAG A FEJLESZTŐK ÍRÁSOS ENGEDÉLYÉVEL, a közzétenni kívánt tartalom részletes elemzését követően kerülhet sor. Egyéb esetben a fejlesztők hatóság bevonásával blokkolják a közzétett tartalmakat, és peres eljárást kezdeményeznek annak készítője ellen!
+9.)
+A megvásárolt 2HB FoxComm Rendszerre az alább megjelölt időpontokban (hétköznap, H-P: 09:00 – 21:00) teljes támogatás jár. Ez történhet - a felhasználó igénye, és beleegyezése alapján - távoli segítségnyújtás formájában is.
+A távolról kérvényezett teljes Windows operációs rendszer telepítés (újratelepítés) önmagában is fizetős szolgáltatás, mely függ: a távoli eszköz és kapcsolatsebességétől, valamint annak időtartamától.
+10.)
+A Fejlesztő névtelenül adatokat gyűjt a 2HB FoxComm Rendszer telepítéseinek számáról, és azokat bizalmasan kezelve 1 évig megőrzi. Az adatok nem tartalmaznak személyes információkat.
+Az adatgyűjtés kizárólag az eszköz CPU/RAM mennyiségére, valamint a 2HB FoxComm Rendszer indításainak számára vonatkozóan történik.
+10./1.)
+ADATVÉDELEM
+-Az adatvédelem tárgya:
+
+Az adatvédelem tárgyát személyes adatok képezik. Ezek egyéni adatok, amelyek egy meghatározott személlyel kapcsolatos személyes vagy tárgybéli körülményekhez kapcsolódnak. Ezek közé tartozik a név, a postai cím, az elektronikus levelezési cím és az adathasználattal kapcsolatos adatok, mint például egy számítógép IP-címe.
+-Automatikus, anonim adatgyűjtés, adatfeldolgozás és adathasználat:
+
+Automatikusan gyűjtjük, feldolgozzuk és használjuk azon nem személyes információkat, amelyeket a felhasználónál történő telepítés során. Ezek közé tartozik:
+• Az eszköz CPU/RAM mennyisége,
+
+• Az operációs rendszer típusa,
+
+• A hozzáférést szerző gazdaszámítógép neve,
+
+• A szerverre érkező hozzáférési kérés időpontja,
+
+• IP-cím,
+
+• A 2HB FoxComm Rendszer indításainak száma.
+
+11.)
+A 2HB FoxComm rendszerhez a használat segítéséhez bemutatóvideó készül, illetve weboldal is fejlesztésre kerül, ahol naprakészen tájékozódhat a rendszer frissítéséről és támogatottsági állapotáról.
+12.)
+A 2HB FoxComm Rendszer vételárának átutalását követően, a beérkezett összegről számla készül, melyet e-mailben a szamlazz.hu rendszer küld ki. A vállalkozás üzemeltetője Csábi Krisztina EV.
+A számla kiállításához szükséges: a vevő neve, címe, valamint e-mail címe!
+Ha ezt nem adta még meg, kérem, hogy az elszámolás miatt haladéktalanul küldje el e-mailben az admin@heiner.hu vagy a csabi.krisztina.09@gmail.com címek valamelyikére!
+13.)
+A ETM 2HB FoxComm Rendszer aktiválás köteles! A megvásárlást követően a licenckulcsot, és az aktiválási lépéseket e-mailben küldjük ki az ön által
+megadott e-mail címre! A ETM Community OS aktiválása nélkül, csak az alap windows rendszer működik, annak használatában semmilyen korlátozás nincs!
+14.)
+Az aktiváláskor a számítógép hardvereinek gyártási számát (ahogy minden szoftvergyártó is) adatbázisban rögzítjük! Egy esetleges újra telepítéskor így az aktiválás újra elvégezhető, de kizárólag azon a számítógépen, amelyen az adott kulccsal azt korábban már aktiválták! Erre, az aktiváló ablakban figyelmeztetést is fog kapni! (Pl. Nem az adott géphez tartozó kulcs, stb.)
+15.)
+FIGYELMEZTETÉS!:
+A kulcs többszöri felhasználási kísérlete másik számítógépen egy adott próbálkozás-szám után letiltásra kerül, és a termék ára elveszik!
+16.)
+Az aktiváló ablakban találomra beírt kulcsok, egy adott próbálkozás-szám után feketelistára teszik az eszközt, így azt később a megvásárolt kulccsal sem lehet aktiválni!
+17.)
+A fejlesztő a termékre munkanapokon: 9-21 óráig támogatást vállal, mely támogatás kiterjed az aktiválási és telepítési nehézségek megoldására.
+A teljes távoli telepítés és a számítógép (Windows operációs rendszer futtatására alkalmas számítástechnikai eszközök) konfigurálása fizetős szolgáltatás, melynek díjszabása függ a rendszer teljesítményétől, ezáltal így a felhasznált munkaidőtől!
+18.)
+A Rendszer betöltő (továbbiakban: „bootloader” is.) a FOX rendszer indítását lehetővé
+tevő nélkülözhetetlen modul.
+Feladata az alrendszer indítási folyamat előkészítésének átvétele, majd annak folytatása, és a
+FOX rendszer boot-session-nek elvégzése.
+A rendszerbetöltő kinyitása/feloldása a rendszer indítási beállításainak finomhangolását,
+illetve az előkészítő (preloader) folyamat lefutását követő feladatátvétel módjának beállítás
+módosítását teszi lehetővé.
+A bootloader kinyitása egyéb, az operációs rendszer (Windows) által használt, a ETM FOX
+által nem módosított, jogtalan beállítását és módosítását is lehetővé teszi. Éppen ezért
+alapértelmezett állapotában, -mint minden bootszekvenciát tartalmazó szoftver istermészetesen zároltan, szolgáltatói (2HB) zárolással ellátva van jelen a rendszerben.
+A bootloader feloldására kizárólag a Fejlesztő jogosult.
+A bootloader nyitására a Fejlesztő fenntartja a jogot, az ügyfél számítógépén távoli
+hozzáféréssel, vagy személyesen. Kizárólag abban az esetben, ha az adott hardver
+konfigurációja miatt, ezek (CSAK a FOX beállítások) módosítása a helyes működéshez
+megkívánják. Természetesen a beállítások konfigurálásának befejezése után, annak
+visszazárásával.
+-Nyitások:
+A bootloader feloldása/kinyitása minden esetben a Fejlesztő által történik, más által
+semmilyen körülmények között, sem meghatalmazással, sem egyéb megbízással nem
+történik.
+A nyitásának lehetősége rejtett, felhasználó által nem látható helyen található, és meg nem
+engedett módon az ÁSZF-be ütköző tevékenységnek minősül a kinyitással történő
+próbálkozás.
+-Kinyitás illegális módon:
+Amennyiben a vásárló/felhasználó bármely illegális módon a védelmi rendszert kijátszva a
+rendszerbetöltőt feloldja, annak visszazárása gyári állapotúra a Fejlesztő beavatkozása nélkül
+nem lehetséges.
+Nyitott rendszerbetöltővel a FOX rendszer, és azon keresztül a gazdarendszer használata
+sem biztonságos, így ez esetben a Fejlesztők nem vállalnak felelősséget a rendszerbe történő
+illetéktelen behatolások, adatvesztések, és egyéb kártékony külső tevékenységek okozta
+károkért.
+A kinyitási próbálkozások néhány próbálkozásszám után véglegesen zárolják a
+rendszerbetöltőt. Ebben esetben a Fejlesztő általi feloldásra egy gyári rendszerbetöltő
+ismételt importálása után lesz lehetőség.
+Ez esetben a Fejlesztő a gyári állapotú rendszerbetöltőre történő helyreállításért költséget
+számol fel, mely 5.000Ft alkalmanként! A Fejlesztő ez esetben nem vállal a rendszer
+biztonságos működéséért felelősséget!
+Amennyiben a rendszerbetöltő fel van oldva meg nem engedett módon, vagy
+próbálkozások miatt le tiltásra kerül a következők lépnek érvénybe:
+-Feloldott rendszerbetöltő:
+ A FOX rendszer nem kaphat frissítéseket. A frissítés(ek) megjelenése esetén az értesítő
+ablak tájékoztatja a felhasználót, hogy FOX rendszert csak az éppen aktuális verzióval
+indíthatja el, a frissítések nem töltődnek le, és nem kerülnek telepítése biztonsági okokból.
+Valamint minden FOX indításkor a boot ablakban figyelmeztetés olvasható arról, hogy a
+rendszerbetöltő fel van oldva.
+-Feloldott bootloaderes FOX termékekre a 2HB Informatika nem nyújt
+semmilyen támogatást!
+-Letiltott rendszerbetöltő többszöri nyitási próbálkozás után:
+ A FOX rendszer nem indítható el. A felhasználónak fel kell vennie a Fejlesztővel a
+kapcsolatot annak feloldáshoz. Ebben az esetben a FOX rendszer biztonságossága nem
+sérül, viszont a rendszerbetöltő nyitásának feloldási kísérlete ellenkezik a rendeltetés szerű
+használat elveivel. Így mindaddig, míg nem történik Fejlesztői beavatkozás, a FOX rendszer
+nem használható.
+ Természetesen a gazdarendszer (Windows) továbbra is zavartalanul használható marad
+
+----------------------ooooooooooooooooooooooooooooo--------------------
+
+Adatvédelmi nyilatkozat
+
+1.)
+Meghatározások:
+
+– GDPR: (General Data Protection Regulation): az Európai Unió új adatvédelmi rendelete;
+– adatkezelés: a személyes adatokon, vagy adatállományokon automatizált, vagy nem automatizált módon végzett bármely művelet, vagy ezen műveletek összessége.
+Ezek magukban foglalják: a gyűjtés, a rögzítés, a tagolás, az átalakítás vagy megváltoztatás, a rendszerezés, a tárolás, , a lekérdezés, a betekintés, a felhasználás, a közlés, a továbbítás, a terjesztés ill. egyéb módon történő hozzáférhetővé tétel útján, az összehangolás vagy összekapcsolás, a korlátozás, a törlés, valamint a megsemmisítés műveleteit;
+– adatfeldolgozó: az a természetes vagy jogi személy, közhatalmi szerv, ügynökség vagy bármely egyéb szerv, amely az adatkezelő nevében személyes adatokat kezel;
+– személyes adat: Az azonosított vagy azonosítható természetes személyre (érintett) vonatkozó bármely információ; Azonosítható az a természetes személy, aki közvetlen vagy közvetett módon, különösen valamely azonosító, például név, szám, helymeghatározó adat, online azonosító vagy a természetes személy testi, fiziológiai, genetikai, szellemi, gazdasági, kulturális vagy szociális azonosságára vonatkozó egy vagy több tényező alapján azonosítható;
+– adatkezelő: az a természetes vagy jogi személy, közhatalmi szerv, ügynökség vagy bármely egyéb szerv, amely a személyes adatok kezelésének céljait és eszközeit önállóan vagy másokkal együtt meghatározza; Ha az adatkezelés céljait és eszközeit az uniós, vagy a tagállami jog határozza meg, az adatkezelőt, vagy az adatkezelő kijelölésére vonatkozó különös szempontokat az uniós, vagy a tagállami jog is meghatározhatja;
+– az érintett hozzájárulása: az érintett akaratának önkéntes, konkrét és megfelelő tájékoztatáson alapuló, és egyértelmű kinyilvánítása, amellyel az érintett nyilatkozat, vagy a megerősítést félreérthetetlenül kifejező cselekedet útján jelzi, hogy beleegyezését adja az őt érintő személyes adatok kezeléséhez;
+– adatvédelmi incidens: az adatbiztonság olyan sérülése, amely a továbbított, tárolt vagy más módon kezelt személyes adatok véletlen, vagy jogellenes megsemmisítését, elvesztését, megváltoztatását, jogosulatlan közlését, vagy az azokhoz való jogosulatlan hozzáférést eredményezi.
+– címzett: az a természetes vagy jogi személy, közhatalmi szerv, ügynökség, vagy bármely egyéb szerv, akivel vagy amellyel a személyes adatot közlik, függetlenül attól, hogy harmadik fél-e. Azon közhatalmi szervek, amelyek egy egyedi vizsgálat keretében az uniós, vagy a tagállami joggal összhangban férhetnek hozzá személyes adatokhoz, nem minősülnek címzettnek; az említett adatok e közhatalmi szervek általi kezelése meg kell, hogy feleljen az adatkezelés céljainak megfelelően az alkalmazandó adatvédelmi szabályoknak;
+– harmadik fél: az a természetes vagy jogi személy, közhatalmi szerv, ügynökség vagy bármely egyéb szerv, amely nem azonos az érintettel, az adatkezelővel, az adatfeldolgozóval vagy azokkal a személyekkel, akik az adatkezelő vagy adatfeldolgozó közvetlen irányítása alatt a személyes adatok kezelésére felhatalmazást kaptak.
+
+2.) Az ÁSZF hatálya, elfogadása:
+ A közöttünk létrejövő szerződés tartalmát – a vonatkozó kötelező érvényű jogszabályok
+rendelkezései mellett – a jelen Általános Szerződési Feltételek („ÁSZF”) határozzák meg.
+ Ennek megfelelően tartalmazza a jelen „ÁSZF” az Önt, és a Fejlesztőt illető jogokat és
+kötelezettségeket, a szerződés létrejöttének feltételeit, a teljesítési határidőket, a szállítási és
+fizetési feltételeket, a felelősségi szabályokat, valamint az elállási jog gyakorlásának
+feltételeit.
+ A Rendszer használatához szükséges azon technikai tájékoztatást, melyet jelen ÁSZF nem
+tartalmaz, a honlapon elérhető egyéb tájékoztatások nyújtják
+
+3.) A szabályzat módosíthatósága:
+A Fejlesztő fenntartja a jogot a jelen ÁSZF módosítására a mindenkori hatályos
+jogszabályoknak megfelelően, ideértve a tájékoztatási kötelezettségét is.
+A Szolgáltató fenntart magának minden jogot a weboldal, a „FCOS”, az „ÁSZF”, illetve
+ezeknek bármely részlete és az azon megjelenő tartalmak, valamint a weboldal és a „FCOS”
+terjesztésének, megváltoztatásának tekintetében. Tilos a weboldalon megjelenő tartalmak
+vagy azok bármely részletének letöltése, elektronikus tárolása, feldolgozása és esetleges
+értékesítése a Szolgáltató írásos hozzájárulása nélkül!
+A Szolgáltató fenntart magának minden jogot a 2HB FoxComm Rendszer, annak
+bármely részlete és az azon megjelenő tartalmak, valamint a Rendszer terjesztésének
+tekintetében.
+ Tilos a Rendszer felületén megjelenő fejlesztői tartalmak vagy azok bármely fejlesztői
+részletének meg nem engedett módú letöltése, elektronikus tárolása, feldolgozása és
+értékesítése, bármely közösségi média felületén a működés, vagy annak részlete(i)
+bemutatása, bármely részének visszafejtése, feltörése, meg nem engedett módon történő
+manipulálása! A Szolgáltató kizárólagos, írásban tett hozzájárulása nélkül.
+ A Szolgáltató fenntartja magának ezen jog gyakorlását kizárólag papír alapon, kettő tanú
+jelenlétében megtett felhatalmazás formájára.
+4.)
+Ön, a megrendelése véglegesítése előtt köteles megismerni a jelen ÁSZF rendelkezéseit.
+5.)
+A Rendszer megvásárlásával Ön elfogadja a jelen ÁSZF rendelkezéseit, és az ÁSZF
+maradéktalanul az Ön és az Szolgáltató között létrejövő szerződés részét képezi.
+
+6.)
+REGISZTRÁCIÓ/VÁSÁRLÁS:
+-Megvásárolható termékek, szolgáltatások köre:
+A honlapon a megvásárolható termékek lényeges tulajdonságairól az egyes termékeknél
+szereplő leírásokban adunk tájékoztatást. (Folyamatos fejlesztés alatt.)
+-Regisztráció:
+Amennyiben vásárolni szeretne, úgy az első vásárlás alkalmával meg kell adnia a
+vásárláshoz szükséges adatokat is.
+Így a nevét, számlázási és szállítási adatait, e-mail címét, valamint a későbbi belépéshez
+szükséges jelszavát.
+A regisztráció véglegesítése előtt szükséges a regisztrációs feltételek elfogadása is.
+A regisztrációt e-mailben visszaigazolja a rendszer. A vevő köteles az általa megadott
+jelszót bizalmasan kezelni.
+Amennyiben az azonosítás során a vevő egyedi azonosítója és jelszava helyes, és a
+megadását követően a vevő adatai arra jogosulatlan harmadik személy birtokába kerültek,
+az ebből eredő károkért, illetve hátrányokért az Adatkezelő felelősséget nem vállal!
+A felhasználók e-mail címük megadásával hozzájárulnak ahhoz, hogy a Fejlesztő/
+Szolgáltató technikai jellegű üzenetet küldjön számukra.
+A regisztrált adatokat a Fejlesztő kérelemre törli a rendszerből.
+A törlési kérelem biztonsági okokból csak akkor lesz érvényes, ha a törlési kérelmet a
+felhasználó e-mailben megerősíti, így elkerülhető, hogy valaki szándékosan vagy tévedésből
+mást töröljön a regisztrációs adatbázisból.
+A regisztrációt az e-mail cím azonosítja, tehát egy e-mail címet csak egyszer lehet
+regisztrálni.
+A regisztráció kötelezettségekkel nem jár.
+- A 2HB FoxComm Rendszer nem ingyenesen kerül forgalomba.
+A termék vételára kizárólagosan a 2HB FoxComm Rendszerre, és minden, a 2HB Informatika
+által integrált kiegészítő eszköz fejlesztési költségeire terjed ki. Ez a vételár a
+Windows operációs rendszert, azaz annak jogtiszta vételárát NEM TARTALMAZZA! A
+Microsoft Windows operációs rendszert aktiválni és licencelni kell, mely a felhasználó
+feladata! A vételár nem tartalmazza -nem is tartalmazhatja- a harmadik fél által ingyenesen
+fejlesztett összetevőket, melyek integrálásra kerültek a felhasználó(k) érdekében.
+-A megvásárolt 2HB FoxComm Rendszerre az alább megjelölt időpontokban
+(hétköznap, H-P: 09:00 – 21:00) teljes támogatás jár.
+ Ez történhet - a felhasználó igénye, és beleegyezése alapján - távoli segítségnyújtás
+formájában is.
+ A távolról kérvényezett teljes Windows operációs rendszer telepítés (újratelepítés)
+önmagában is fizetős szolgáltatás, mely függ: a távoli eszköz és kapcsolatsebességétől,
+valamint annak időtartamától.
+A 2HB FoxComm Rendszer forrásának felhasználó általi terjesztését a fejlesztő nem
+engedélyezi, a fizetett változat tovább terjesztéséhez, és tovább értékesítéséhez a fejlesztő
+nem járul hozzá!
+-Fizetési mód(ok) leírása:
+A 2HB FoxComm Rendszer vételárának megfizetése átutalással történik. A vételárnak a
+megadott számlaszámra történő beérkezése után elektronikus számla kerül kiállításra a vevő
+megadott adatainak felhasználásával.
+-Szállítási költség leírása:
+A FOX OS megvásárlásával önnek szállítási költsége nem keletkezik.
+-A rendelés/vásárlás visszaigazolása:
+A megrendelés/vásárlás visszaigazolása kizárólag elektronikus úton -a vásárló által
+megadott e-mail címre- történik!
+-Eljárás hibás ár esetén:
+Nyilvánvalóan hibásan feltüntetett árnak minősül pl.:
+• 0 Ft-os ár,
+• kedvezménnyel csökkentett, de a kedvezményt tévesen feltüntető ár (pl.: 1000 Ft-os
+termék esetén a 50 %-os kedvezmény feltüntetése mellett 100 Ft-ért kínált termék).
+ Hibás ár feltüntetése esetén Szolgáltató felajánlja a termék valós áron történő
+megvásárlásának lehetőségét, mely információ birtokában a Vásárló eldöntheti, hogy
+megrendeli valós áron a terméket, vagy minden hátrányos jogkövetkezmény nélkül
+lemondja a megrendelést.
+7.)
+A MEGRENDELÉSEK FELDOLGOZÁSA ÉS TELJESÍTÉS
+-A megrendelések feldolgozása nyitvatartási időben történik. A megrendelés
+feldolgozásaként megjelölt időpontokon kívül is van lehetőség a megrendelés leadására.
+Amennyiben a rendelés leadása munkaidő lejárta után történik, az azt követő munkanapon
+kerül feldolgozásra. Egyedi esetben -egyeztetés alapján- ettől a Fejlesztő eltérhet. A
+Szolgáltató elektronikus úton visszaigazolja, hogy mikor tudja teljesíteni a megrendelését.
+-A 2HB FoxComm Rendszer forrásának felhasználó általi terjesztését a fejlesztő nem
+engedélyezi, a fizetett változat tovább terjesztéséhez, és tovább értékesítéséhez a fejlesztő
+nem járul hozzá!
+8.) Minden meg nem említett rendelkezésről a mindenkor érvényes adatkezelési törvények az irányadók!
