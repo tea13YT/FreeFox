@@ -30,10 +30,15 @@ pub const TITLE_LINE: &str = "2HB FoxComm 5.1 - Windows 11 Pro | Build: 26.1.0.A
 pub const WIN_W: f32 = 1019.0;
 pub const WIN_H: f32 = 769.0;
 
+/// Ablakikon (tálca, Alt+Tab). Az exe ikonját a `build.rs` ágyazza be.
+const ICON_PNG: &[u8] = include_bytes!("../assets/icon.png");
+
 fn main() -> eframe::Result {
+    let icon = eframe::icon_data::from_png_bytes(ICON_PNG).expect("hibás beágyazott ikon");
     let options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
             .with_title(APP_NAME)
+            .with_icon(icon)
             .with_inner_size([WIN_W, WIN_H])
             .with_min_inner_size([WIN_W, WIN_H])
             .with_max_inner_size([WIN_W, WIN_H])
